@@ -1,5 +1,23 @@
 [
   {
+    "id": "8",
+    "title": "Gold Medal in M.Tech (2024–2026 Batch)",
+    "content": "The Biomanufacturing Process Laboratory (BMPL) proudly congratulates our dissertation student, Shruti Pragyan Tripathy, on receiving the prestigious Gold Medal in M.Tech (2024–2026 Batch).",
+    "date": "September 19–20, 2026",
+    "category": "Award",
+    "imageUrl": "/updates/event8.jpeg",
+    "link": "#"
+  },
+  {
+    "id": "9",
+    "title": "Best Innovation Award (Women Category)",
+    "content": "The Biomanufacturing Process Laboratory (BMPL) proudly congratulates our dissertation student, Alice Smith, on receiving the Best Innovation Award in the Women Category for her dissertation project “Design of an Algal Photobioreactor for Direct Air Carbon Capture (DAC) and Indoor Air Purification Unit.”",
+    "date": "September 19–20, 2026",
+    "category": "Award",
+    "imageUrl": "/updates/event9.jpeg",
+    "link": "#"
+  },
+  {
     "id": "1",
     "title": "Invited Lecture at APA BioForum Conference",
     "content": "PI Dr. Poonam Choudhary delivered an invited lecture at the APA BioForum Conference hosted at IIT Mandi on the topic \"Engineering Functional Biomaterials: From Waste-Derived Biopolymers to Hydrogel Platforms through Biomanufacturing Strategies.\" The presentation highlighted recent advances in sustainable biomaterial development, hydrogel engineering, and translational biomanufacturing approaches for regenerative medicine applications.",
