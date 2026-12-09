@@ -1,5 +1,25 @@
 [
   {
+    "id": "pub-8",
+    "title": "Sustainable Bioenergy Production from Microalgae Within a Circular Economy Framework: Life-Cycle and Techno-Economic Perspectives",
+    "authors": ["Amit Dobhal", "Rohinish Grover", "Himanshu Kumar", "Senthil Nagappan", "Poonam Choudhary"],
+    "journal": "Sustainable Biofuel Development, Springer",
+    "year": 2027,
+    "doi": "",
+    "pdfUrl": "#",
+    "tags": ["Book Chapter"]
+  },
+  {
+    "id": "pub-7",
+    "title": "Advancing Sustainable Biomanufacturing: Integrating Algae-Based Biorefinery with Genetic Engineering",
+    "authors": ["Madhu Yadav", "Neha Goel", "Poonam Choudhary"],
+    "journal": "Bioprocess Approaches for Sustainable Biorefineries (Eds. B. Gurunathan, M. Krishania, N. K. Ramamoorthy), Springer Nature Singapore (Pages: 319–344)",
+    "year": 2026,
+    "doi": "10.1007/978-981-95-9528-0_12",
+    "pdfUrl": "#",
+    "tags": ["Book Chapter"]
+  },
+  {
     "id": "pub-1",
     "title": "A sequential downstream strategy for polychromatic proteins from Spirulina platensis: integrating thermo-mechano-chemical disruption with high-yield fractionation",
     "authors": ["Neha Goel", "Poonam Choudhary"],
@@ -15,7 +35,7 @@
     "authors": ["Neha Goel", "Ariz Hussain", "Poonam Choudhary"],
     "journal": "Asia-Pacific Journal of Chemical Engineering, Wiley",
     "year": 2026,
-    "doi": "https://doi.org/10.1002/apj.70277.",
+    "doi": "10.1002/apj.70277",
     "pdfUrl": "#",
     "tags": ["Journal Article"]
   },
