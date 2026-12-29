@@ -35,11 +35,15 @@ export interface NewsItem {
 export interface Career {
   id: string;
   title: string;
-  type: 'Postdoc' | 'PhD' | 'Internship' | 'Research Assistant';
+  type: 'Postdoc' | 'PhD' | 'Internship' | 'Research Assistant' | 'Project Staff';
   description: string;
   requirements: string[];
   postedDate: string;
   deadline: string;
+  positions?: string;
+  emoluments?: string;
+  duration?: string;
+  pdfUrl?: string; // Official advertisement, served from /public
 }
 
 export interface ContactInfo {

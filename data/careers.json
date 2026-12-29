@@ -1,3 +1,18 @@
 [
-  
+  {
+    "id": "project-associate-2026",
+    "title": "Project Associate",
+    "type": "Project Staff",
+    "description": "Under the supervision of Dr. Poonam Choudhary, BMPL invites applications from eligible Indian nationals for a Project Associate position at IIT Roorkee. For detailed application instructions, please refer to the official advertisement.",
+    "requirements": [
+      "B.Tech./M.Sc. in Biotechnology, Microbiology, Biochemistry, Bioprocess Engineering or allied disciplines.",
+      "Experience in microbial culture handling, solid-state or submerged fermentation and biochemical analysis is desirable."
+    ],
+    "positions": "01",
+    "emoluments": "₹35,000 + HRA/month",
+    "duration": "1 Year",
+    "postedDate": "24 Dec, 2026",
+    "deadline": "20 Jan, 2027",
+    "pdfUrl": "/careers/project-associate-advertisement-2026.pdf"
+  }
 ]

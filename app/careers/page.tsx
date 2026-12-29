@@ -82,17 +82,43 @@ export default function CareersPage() {
                       </h3>
                     </div>
                     
-                    <a 
-                      href={`mailto:${contactEmail}?subject=Application:%20${encodeURIComponent(job.title)}`}
-                      className="shrink-0 bg-slate-900 hover:bg-[#009966] text-white px-6 py-2.5 rounded-sm text-sm font-bold tracking-wide transition-colors text-center shadow-sm"
-                    >
-                      Apply Now
-                    </a>
+                    <div className="shrink-0 flex flex-col sm:flex-row gap-3">
+                      {job.pdfUrl && (
+                        <a
+                          href={job.pdfUrl}
+                          download
+                          className="border border-slate-300 hover:border-[#009966] hover:text-[#009966] text-slate-700 px-6 py-2.5 rounded-sm text-sm font-bold tracking-wide transition-colors text-center"
+                        >
+                          Download Advertisement (PDF)
+                        </a>
+                      )}
+                      <a 
+                        href={`mailto:${contactEmail}?subject=Application:%20${encodeURIComponent(job.title)}`}
+                        className="bg-slate-900 hover:bg-[#009966] text-white px-6 py-2.5 rounded-sm text-sm font-bold tracking-wide transition-colors text-center shadow-sm"
+                      >
+                        Apply Now
+                      </a>
+                    </div>
                   </div>
 
                   <p className="text-slate-600 text-base leading-relaxed mb-6 w-full">
                     {job.description}
                   </p>
+
+                  {(job.positions || job.emoluments || job.duration) && (
+                    <dl className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6 w-full">
+                      {[
+                        { label: 'No. of Positions', value: job.positions },
+                        { label: 'Emoluments', value: job.emoluments },
+                        { label: 'Duration', value: job.duration },
+                      ].filter((detail) => detail.value).map((detail) => (
+                        <div key={detail.label} className="border-l-2 border-[#009966] pl-4">
+                          <dt className="text-xs font-bold text-slate-500 uppercase tracking-wider mb-1">{detail.label}</dt>
+                          <dd className="text-base font-bold text-slate-900">{detail.value}</dd>
+                        </div>
+                      ))}
+                    </dl>
+                  )}
 
                   <div className="bg-slate-50 border border-slate-100 p-5 rounded-sm mb-6 w-full">
                     <h4 className="text-xs font-bold text-slate-900 mb-3 uppercase tracking-wider">
@@ -113,6 +139,7 @@ export default function CareersPage() {
                   <div className="flex flex-wrap items-center gap-6 text-[10px] md:text-xs font-bold uppercase tracking-widest text-slate-400 border-t border-slate-100 pt-4 mt-auto">
                     <p>Posted: <span className="text-slate-600">{job.postedDate}</span></p>
                     <p>Deadline: <span className="text-[#009966]">{job.deadline}</span></p>
+                    <p>Email: <a href={`mailto:${contactEmail}`} className="text-slate-600 hover:text-[#009966] normal-case tracking-normal text-xs md:text-sm break-all">{contactEmail}</a></p>
                   </div>
                 </div>
               ))}
